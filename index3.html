@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid template layout</title>
+    <style>
+        .container{
+            display: grid;
+            height: 500px;
+            width: 850px;
+            gap: 16px;
+            border: 2px solid rgb(201, 11, 11);
+            /* grid-template-columns: 1fr 2fr 1fr; */
+            /* grid-template-rows: 1fr 1fr 1fr; */
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: 100px 100px;
+            grid-auto-rows: 80px;
+            grid-auto-flow: row;
+            /* background-color: #ffffff; */
+            /* padding: 10px; */
+        }
+        .box{
+            background-color: rgb(240, 13, 59);
+            width:60px;
+            height:60px;
+
+        }
+        .a{
+            justify-self: start;
+            align-self: start;
+            
+        }
+        .b{
+            justify-self: center;
+            align-self: end;
+
+        }
+        .c{
+            justify-self: end;
+            align-self: start;
+        }
+        .d{
+            justify-self: start;
+            align-self: center;
+        }
+        .e{
+            justify-self: center;
+            align-self: center;
+        }
+        .f{
+            justify-self: end;
+            align-self: center;
+        }
+        .g{
+            justify-self: start;
+            align-self: end;
+        }
+        .h{
+            justify-self: center;
+            align-self: start;
+        }
+        .i{
+            justify-self: end;
+            align-self: end;
+        }
+            
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box a"></div>
+        <div class="box b"></div>
+        <div class="box c"></div>
+        <div class="box d"></div>
+        <div class="box e"></div>
+        <div class="box f"></div>
+        <div class="box g"></div>
+        <div class="box h"></div>
+        <div class="box i"></div>
+    </div>
+</body>
+</html>
